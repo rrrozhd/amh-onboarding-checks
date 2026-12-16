@@ -1,5 +1,7 @@
 """A small greeting for onboarding exercises."""
 
 
-def greet(name: str) -> str:
-    return f"Hello, {name}!"
+def greet(name: str, *, salutation: str = "Hello") -> str:
+    name = name.strip() or "there"
+    salutation = salutation.strip() or "Hello"
+    return f"{salutation}, {name}!"
